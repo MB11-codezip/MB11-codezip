@@ -1,11 +1,4 @@
-## Hi there 👋
-
-<!--
-**MB11-codezip/MB11-codezip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...# 💫 About Me:
+# 💫 About Me:
 I am a Computer Science under graduate with basic knowledge of<br>web development. I have learned HTML, CSS and Javascript to <br>create simple web pages. On the backend, I have a basic <br>understanding of PHP and working with databases like MySQL.<br>I am eager to improve my skills, learn new technologies, and gain <br>practical experience. As a fresher, I am looking for an opportunity to<br>start my career and grow as a web developer.<br><br>I'm also working on React and Node.js<br>
 
 
@@ -23,11 +16,3 @@ I am a Computer Science under graduate with basic knowledge of<br>web developmen
 [![](https://visitcount.itsvg.in/api?id=MB11-codezip&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
