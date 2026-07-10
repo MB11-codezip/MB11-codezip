@@ -1,5 +1,7 @@
 # 💫 About Me:
-I am a Computer Science under graduate with basic knowledge of<br>web development. I have learned HTML, CSS and Javascript to <br>create simple web pages. On the backend, I have a basic <br>understanding of PHP and working with databases like MySQL.<br>I am eager to improve my skills, learn new technologies, and gain <br>practical experience. As a fresher, I am looking for an opportunity to<br>start my career and grow as a web developer.<br><br>I'm also working on React and Node.js<br>
+Computer Applications student with foundational knowledge of HTML, CSS, JavaScript, and web development. Experienced in building
+responsive web applications using React, Python, and Django. Passionate about creating user-friendly interfaces and solving real-world
+problems through technology. Seeking a Frontend Developer internship or entry-level role to apply technical skills and gain industry experience.
 
 
 ## 🌐 Socials:
